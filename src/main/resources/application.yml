@@ -1,0 +1,9 @@
+#spring.application.name=oneIed
+#spring.servlet.multipart.location=C:\\Users\\harsh_fulzele\\Documents
+
+spring:
+  application:
+    name:oneIed
+  servlet:
+    multipart:
+      location:C:\\Users\\harsh_fulzele\\Documents

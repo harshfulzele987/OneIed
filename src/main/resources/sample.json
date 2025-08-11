@@ -1,0 +1,25 @@
+
+// "sample Json structure for voilation and PDM grouping, help to build DTO"
+
+{
+  "violations": [
+    {
+      "file": "src/MyClass.java",
+      "line": 42,
+      "issues": [
+        {
+          "tool": "Checkstyle",
+          "rule": "WhitespaceAfterCheck",
+          "message": "'if' is not followed by whitespace.",
+          "severity": "warning"
+        },
+        {
+          "tool": "PMD",
+          "rule": "UnusedLocalVariable",
+          "message": "Avoid unused local variables such as 'temp'.",
+          "priority": "3"
+        }
+      ]
+    }
+  ]
+}
